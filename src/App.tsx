@@ -1,6 +1,5 @@
 import { useMemo, useState } from 'react';
 import { BottomNav } from './components/BottomNav';
-import { ContactModal } from './components/ContactModal';
 import { Header } from './components/Header';
 import { HomeTab } from './components/HomeTab';
 import { MatchDetailModal } from './components/MatchDetailModal';
@@ -32,7 +31,6 @@ export default function App() {
   } | null>(null);
   const [videoPlayerIdFilter, setVideoPlayerIdFilter] = useState<string | null>(null);
   const [highlightedPlayerId, setHighlightedPlayerId] = useState<string | null>(null);
-  const [isContactOpen, setIsContactOpen] = useState<boolean>(false);
 
   const { data, source, isLoading, isOfflineError, refresh } = useHubData();
 
@@ -108,7 +106,6 @@ export default function App() {
         isLoading={isLoading}
         isOfflineError={isOfflineError}
         onRefresh={refresh}
-        onOpenContact={() => setIsContactOpen(true)}
       />
 
       <main className="app-main">
@@ -195,8 +192,6 @@ export default function App() {
         onJumpToPlayer={(pid) => handleJumpToPlayer(pid, modalSeason.id)}
         onClose={() => setSelectedMatch(null)}
       />
-
-      <ContactModal isOpen={isContactOpen} onClose={() => setIsContactOpen(false)} />
     </div>
   );
 }
