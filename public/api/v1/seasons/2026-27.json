@@ -3,16 +3,16 @@
   "label": "2026-27",
   "competition": "J2リーグ",
   "manager": "長澤 徹",
-  "note": "秋春制移行初年度。第19節終了時点で8勝8分3敗・勝点32の8位（21得点16失点）。",
+  "note": "秋春制移行初年度。第20節終了時点で8勝8分4敗・勝点32（21得点17失点）。",
   "summary": {
     "rank": 8,
-    "played": 19,
+    "played": 20,
     "won": 8,
     "drawn": 8,
-    "lost": 3,
+    "lost": 4,
     "gf": 21,
-    "ga": 16,
-    "gd": 5,
+    "ga": 17,
+    "gd": 4,
     "points": 32
   },
   "standings": [
@@ -96,11 +96,11 @@
     {
       "rank": 8,
       "team": "湘南ベルマーレ",
-      "played": 19,
+      "played": 20,
       "won": 8,
       "drawn": 8,
-      "lost": 3,
-      "gd": 5,
+      "lost": 4,
+      "gd": 4,
       "points": 32,
       "is_target": true
     },
@@ -497,10 +497,35 @@
       "is_home": true,
       "opponent": "富山",
       "stadium": "レモンＳ",
-      "status": "scheduled",
-      "ticket_url": "https://www.jleague-ticket.jp/sales/perform/2634861/001",
-      "result": null,
-      "lineup": null,
+      "status": "finished",
+      "ticket_url": null,
+      "result": {
+        "bellmare_score": 0,
+        "opponent_score": 1,
+        "scorers": []
+      },
+      "lineup": {
+        "formation": "",
+        "starters": [
+          31,
+          2,
+          3,
+          15,
+          6,
+          17,
+          26,
+          37,
+          86,
+          19,
+          34
+        ],
+        "substitutes": [
+          18,
+          20,
+          30,
+          38
+        ]
+      },
       "stats": null,
       "jleague_match_url": "https://www.jleague.jp/match/j2/2026/112908/#summary"
     },
@@ -1387,7 +1412,7 @@
       "position": "DF",
       "height": 184,
       "weight": 75,
-      "apps": 18,
+      "apps": 19,
       "goals": 1,
       "assists": 0
     },
@@ -1399,7 +1424,7 @@
       "position": "DF",
       "height": 183,
       "weight": 77,
-      "apps": 17,
+      "apps": 18,
       "goals": 0,
       "assists": 0
     },
@@ -1435,7 +1460,7 @@
       "position": "MF",
       "height": 181,
       "weight": 73,
-      "apps": 19,
+      "apps": 20,
       "goals": 0,
       "assists": 0
     },
@@ -1519,7 +1544,7 @@
       "position": "DF",
       "height": 177,
       "weight": 82,
-      "apps": 12,
+      "apps": 13,
       "goals": 1,
       "assists": 0
     },
@@ -1543,7 +1568,7 @@
       "position": "MF",
       "height": 165,
       "weight": 62,
-      "apps": 16,
+      "apps": 17,
       "goals": 0,
       "assists": 0
     },
@@ -1555,7 +1580,7 @@
       "position": "MF",
       "height": 177,
       "weight": 71,
-      "apps": 4,
+      "apps": 5,
       "goals": 0,
       "assists": 0
     },
@@ -1567,7 +1592,7 @@
       "position": "FW",
       "height": 180,
       "weight": 72,
-      "apps": 17,
+      "apps": 18,
       "goals": 5,
       "assists": 0
     },
@@ -1579,7 +1604,7 @@
       "position": "MF",
       "height": 180,
       "weight": 72,
-      "apps": 5,
+      "apps": 6,
       "goals": 0,
       "assists": 0
     },
@@ -1639,7 +1664,7 @@
       "position": "MF",
       "height": 172,
       "weight": 67,
-      "apps": 15,
+      "apps": 16,
       "goals": 1,
       "assists": 0
     },
@@ -1687,7 +1712,7 @@
       "position": "MF",
       "height": 172,
       "weight": 67,
-      "apps": 7,
+      "apps": 8,
       "goals": 0,
       "assists": 0
     },
@@ -1699,7 +1724,7 @@
       "position": "GK",
       "height": 192,
       "weight": 90,
-      "apps": 19,
+      "apps": 20,
       "goals": 0,
       "assists": 0
     },
@@ -1723,7 +1748,7 @@
       "position": "FW",
       "height": 183,
       "weight": 76,
-      "apps": 18,
+      "apps": 19,
       "goals": 6,
       "assists": 0
     },
@@ -1759,7 +1784,7 @@
       "position": "MF",
       "height": 184,
       "weight": 77,
-      "apps": 16,
+      "apps": 17,
       "goals": 2,
       "assists": 0
     },
@@ -1771,7 +1796,7 @@
       "position": "MF",
       "height": 182,
       "weight": 74,
-      "apps": 14,
+      "apps": 15,
       "goals": 1,
       "assists": 0
     },
@@ -1819,7 +1844,7 @@
       "position": "MF",
       "height": 167,
       "weight": 60,
-      "apps": 13,
+      "apps": 14,
       "goals": 0,
       "assists": 0
     },
