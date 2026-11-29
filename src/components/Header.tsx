@@ -11,7 +11,6 @@ interface HeaderProps {
   isLoading: boolean;
   isOfflineError: boolean;
   onRefresh: () => void;
-  onOpenContact: () => void;
 }
 
 export function Header({
@@ -23,7 +22,6 @@ export function Header({
   isLoading,
   isOfflineError,
   onRefresh,
-  onOpenContact,
 }: HeaderProps) {
   const sourceLabel =
     source === 'live'
@@ -76,16 +74,17 @@ export function Header({
             <span className="refresh-text">{isLoading ? '更新中' : sourceLabel}</span>
           </button>
 
-          <button
-            type="button"
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSc9MgcUAnCaNRQdkcAcNjASYAQsH2bV9g2BuU6oSEhlZn8Jkg/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
             className="contact-header-btn"
-            onClick={onOpenContact}
-            aria-label="お問い合わせ・情報提供"
-            title="お問い合わせ・情報提供"
+            aria-label="お問い合わせ・情報提供（Googleフォーム）"
+            title="お問い合わせ・情報提供（Googleフォーム）"
           >
             <Mail size={15} />
             <span>問合せ</span>
-          </button>
+          </a>
         </div>
       </div>
 
