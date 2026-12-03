@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-11-27T12:14:01+09:00",
+  "updated_at": "2026-12-03T09:51:40+09:00",
   "videos": [
+    {
+      "id": "vid-QUowuFc0LCU",
+      "youtube_id": "QUowuFc0LCU",
+      "title": "BELLMARE FAN FESTA 2026/27 ～全緑湘南合戦～　チーム分けドラフト会議",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-02",
+      "tags": [
+        "新体制・イベント"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-86vINfTEUpE",
+      "youtube_id": "86vINfTEUpE",
+      "title": "【#堂鼻起暉 #池田昌生 #石橋瀬凪 インタビュー】MATCH REPORT｜湘南ベルマーレ vs カターレ富山｜HOME GAME｜明治安田J2リーグ第20節｜2026.11.29",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-01",
+      "tags": [
+        "インタビュー",
+        "ホーム"
+      ],
+      "match_id": "2026-27-r20",
+      "player_ids": [
+        "dohana-kazuki",
+        "ikeda-masaki",
+        "ishibashi-sena"
+      ],
+      "manual_override": false
+    },
+    {
+      "id": "vid-vIuzyQgdwns",
+      "youtube_id": "vIuzyQgdwns",
+      "title": "【Trailer】シーズン後半戦。歓喜を、共に。 / 湘南ベルマーレ vs カターレ富山 - 2026/27明治安田J2リーグ第20節",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-11-29",
+      "tags": [
+        "ホーム",
+        "新体制・イベント"
+      ],
+      "match_id": "2026-27-r20",
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-QhKMm5VScCc",
+      "youtube_id": "QhKMm5VScCc",
+      "title": "【#上月壮一郎 #保田成琉 #武田将平 インタビュー】MATCH REPORT｜湘南ベルマーレ vs ヴァンフォーレ甲府｜HOME GAME｜明治安田J2リーグ第19節｜2026.11.25",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-11-27",
+      "tags": [
+        "勝利試合",
+        "ホーム",
+        "インタビュー"
+      ],
+      "match_id": "2026-27-r19",
+      "player_ids": [
+        "kozuki-soichiro",
+        "yasuda-naru",
+        "takeda-shohei"
+      ],
+      "manual_override": false
+    },
     {
       "id": "vid-rq-oXbqDdI0",
       "youtube_id": "rq-oXbqDdI0",
