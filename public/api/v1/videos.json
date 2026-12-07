@@ -1,6 +1,126 @@
 {
-  "updated_at": "2026-11-27T12:14:01+09:00",
+  "updated_at": "2026-12-07T13:03:42+09:00",
   "videos": [
+    {
+      "id": "vid-q4-JjReo0IA",
+      "youtube_id": "q4-JjReo0IA",
+      "title": "【湘南ベルマーレでの初ゴール！】#武田将平 選手ゴール 12月6日（日）ベガルタ仙台戦　#bellmare #湘南ベルマーレ #jリーグ #サッカー",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-06",
+      "tags": [
+        "ゴール集",
+        "アウェイ"
+      ],
+      "match_id": "2026-27-r21",
+      "player_ids": [
+        "takeda-shohei"
+      ],
+      "manual_override": false
+    },
+    {
+      "id": "vid-8Dv-CftbESs",
+      "youtube_id": "8Dv-CftbESs",
+      "title": "【公式】ハイライト：ベガルタ仙台vs湘南ベルマーレ 明治安田Ｊ２リーグ 第21節 2026/12/6",
+      "source": "jleague",
+      "channel_name": "Jリーグ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-06",
+      "tags": [
+        "ハイライト",
+        "アウェイ"
+      ],
+      "match_id": "2026-27-r21",
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-kcfHZe8Meuo",
+      "youtube_id": "kcfHZe8Meuo",
+      "title": "【Trailer】仲間と、共に、勝つ。 / ベガルタ仙台 vs 湘南ベルマーレ - 2026/27明治安田J2リーグ第21節",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-05",
+      "tags": [
+        "アウェイ"
+      ],
+      "match_id": "2026-27-r21",
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-QUowuFc0LCU",
+      "youtube_id": "QUowuFc0LCU",
+      "title": "BELLMARE FAN FESTA 2026/27 ～全緑湘南合戦～　チーム分けドラフト会議",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-02",
+      "tags": [
+        "新体制・イベント"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-86vINfTEUpE",
+      "youtube_id": "86vINfTEUpE",
+      "title": "【#堂鼻起暉 #池田昌生 #石橋瀬凪 インタビュー】MATCH REPORT｜湘南ベルマーレ vs カターレ富山｜HOME GAME｜明治安田J2リーグ第20節｜2026.11.29",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-01",
+      "tags": [
+        "インタビュー",
+        "ホーム"
+      ],
+      "match_id": "2026-27-r20",
+      "player_ids": [
+        "dohana-kazuki",
+        "ikeda-masaki",
+        "ishibashi-sena"
+      ],
+      "manual_override": false
+    },
+    {
+      "id": "vid-vIuzyQgdwns",
+      "youtube_id": "vIuzyQgdwns",
+      "title": "【Trailer】シーズン後半戦。歓喜を、共に。 / 湘南ベルマーレ vs カターレ富山 - 2026/27明治安田J2リーグ第20節",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-11-29",
+      "tags": [
+        "ホーム"
+      ],
+      "match_id": "2026-27-r20",
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-QhKMm5VScCc",
+      "youtube_id": "QhKMm5VScCc",
+      "title": "【#上月壮一郎 #保田成琉 #武田将平 インタビュー】MATCH REPORT｜湘南ベルマーレ vs ヴァンフォーレ甲府｜HOME GAME｜明治安田J2リーグ第19節｜2026.11.25",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-11-27",
+      "tags": [
+        "インタビュー",
+        "勝利試合",
+        "ホーム"
+      ],
+      "match_id": "2026-27-r19",
+      "player_ids": [
+        "kozuki-soichiro",
+        "yasuda-naru",
+        "takeda-shohei"
+      ],
+      "manual_override": false
+    },
     {
       "id": "vid-rq-oXbqDdI0",
       "youtube_id": "rq-oXbqDdI0",
