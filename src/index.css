@@ -1456,7 +1456,8 @@ a {
   border: 1.5px solid var(--color-border);
   background-color: var(--color-surface);
   color: var(--color-dark);
-  font-size: 0.9rem;
+  /* 16px 未満だと iPhone でタップしたときに画面が拡大される */
+  font-size: 1rem;
   outline: none;
   transition: border-color 0.16s ease;
 }

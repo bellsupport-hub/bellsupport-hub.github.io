@@ -14,11 +14,11 @@
 
 ## 静的JSON API（GitHub Pages配信）
 
-- `public/api/v1/meta.json`
-- `public/api/v1/standings.json`
-- `public/api/v1/matches.json`
-- `public/api/v1/players.json`
+- `public/api/v1/meta.json`（更新日時・シーズン一覧）
+- `public/api/v1/seasons/{シーズンID}.json`（順位表・試合・選手。例: `2026-27.json`）
+- `public/api/v1/videos.json`（公式YouTube動画の一覧とタグ）
 - `public/api/v1/stadium_guide.json`
+- `public/api/v1/club_history.json`
 
 ## 開発・ビルド
 
@@ -28,17 +28,13 @@ npm run dev
 npm run build
 ```
 
-## 実データ自動連携（Gemini API + Google Search Grounding + GitHub Actions）
+## 公式動画の自動取り込み（GitHub Actions）
 
-[scripts/sync-gemini-search.mjs](scripts/sync-gemini-search.mjs) と [.github/workflows/sync-data.yml](.github/workflows/sync-data.yml) により、Google 公式の Gemini API（Google Search Grounding 有効）を使って湘南ベルマーレの順位表・試合日程＆結果・選手名鑑を取得し、数値検算などの自動バリデーションを通したうえで `public/api/v1/*.json` を更新・GitHub Pages に反映します。
+[.github/workflows/sync-videos.yml](.github/workflows/sync-videos.yml) が月・木の 08:00 JST に [scripts/sync-youtube-videos.mjs](scripts/sync-youtube-videos.mjs) を実行し、湘南ベルマーレ公式・Jリーグ公式の YouTube RSS から新着動画を `public/api/v1/videos.json` に追加して、確認用のPRを作ります。
 
-### 設定手順（3ステップ）
-
-1. [Google AI Studio](https://aistudio.google.com/apikey) で無料 API キーを取得します。
-2. このリポジトリの **Settings → Secrets and variables → Actions → New repository secret** で以下を登録します。
-   - Name: `GEMINI_API_KEY`
-   - Secret: 取得した Gemini API キー
-3. **Actions → Sync J.League Data → Run workflow** を実行すると、実データが取得され自動的に GitHub Pages へ再デプロイされます（以降は試合翌朝の月・木・日 07:00 JST に自動実行）。
+- Gemini API キーをリポジトリの Secret `GEMINI_API_KEY` に入れると、タグ付けと試合・選手のひも付けを Gemini で行います（なければルールベース）。
+- PRを作るには、組織とリポジトリの両方の **Settings → Actions → General → Workflow permissions** で「Allow GitHub Actions to create and approve pull requests」をオンにしておく必要があります。
+- 試合結果・順位表（`seasons/*.json`）には自動更新の仕組みがなく、PRで更新しています。
 
 ## 公開URL（GitHub Pages）
 

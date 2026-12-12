@@ -1,4 +1,4 @@
-import { useEffect, useMemo } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import {
   CheckCircle2,
   Circle,
@@ -61,6 +61,20 @@ export function MatchDetailModal({
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [match, onClose]);
 
+  // 開いている間は後ろの画面をスクロールさせず、閉じるボタンにフォーカスを移す
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (!match) return;
+    const previousOverflow = document.body.style.overflow;
+    const previouslyFocused = document.activeElement as HTMLElement | null;
+    document.body.style.overflow = 'hidden';
+    closeButtonRef.current?.focus();
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      previouslyFocused?.focus?.();
+    };
+  }, [match]);
+
   const sortedStarters = useMemo(() => {
     if (!match?.lineup) return [];
     return [...match.lineup.starters].sort((a, b) => {
@@ -110,6 +124,7 @@ export function MatchDetailModal({
             </h2>
           </div>
           <button
+            ref={closeButtonRef}
             type="button"
             className="modal-close-btn"
             onClick={onClose}
