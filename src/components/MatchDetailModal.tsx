@@ -15,6 +15,7 @@ import {
   getOutcomeLabel,
 } from '../utils/format';
 import { getTeamFullName } from '../utils/clubMeta';
+import { LiteYouTube } from './LiteYouTube';
 import { TeamFlag, VenuePin } from './TeamFlag';
 
 interface MatchDetailModalProps {
@@ -370,13 +371,7 @@ export function MatchDetailModal({
                 {videos.map((v) => (
                   <div key={v.id} className="modal-video-card">
                     <div className="video-embed-frame">
-                      <iframe
-                        src={`https://www.youtube-nocookie.com/embed/${v.youtube_id}?rel=0&playsinline=1`}
-                        title={v.title}
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowFullScreen
-                      />
+                      <LiteYouTube youtubeId={v.youtube_id} title={v.title} />
                     </div>
                     <div className="modal-video-meta">
                       <p className="modal-video-title">{v.title}</p>

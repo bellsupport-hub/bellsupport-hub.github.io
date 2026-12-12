@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { CalendarDays, ExternalLink, Search, User, X } from 'lucide-react';
+import { LiteYouTube } from './LiteYouTube';
 import type { Match, Player, SeasonArchive, SeasonId, VideoItem, VideoSource } from '../types';
 import { TeamFlag } from './TeamFlag';
 
@@ -204,13 +205,7 @@ export function VideosTab({
               return (
                 <article key={v.id} className="surface-card video-card">
                   <div className="video-embed-frame">
-                    <iframe
-                      src={`https://www.youtube-nocookie.com/embed/${v.youtube_id}?rel=0&playsinline=1`}
-                      title={v.title}
-                      loading="lazy"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                    />
+                    <LiteYouTube youtubeId={v.youtube_id} title={v.title} />
                   </div>
 
                   <div className="video-card-body">
