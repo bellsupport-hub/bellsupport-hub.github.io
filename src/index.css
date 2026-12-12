@@ -2169,6 +2169,51 @@ a {
   display: block;
 }
 
+/* サムネイルを先に出し、タップで再生する埋め込み */
+.lite-yt {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #0b1522;
+  cursor: pointer;
+  display: block;
+}
+
+.lite-yt-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.lite-yt-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 64px;
+  height: 46px;
+  transform: translate(-50%, -50%);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.72);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  transition: background-color 0.16s ease;
+}
+
+.lite-yt:hover .lite-yt-play,
+.lite-yt:focus-visible .lite-yt-play {
+  background: #e62117;
+}
+
+.lite-yt:focus-visible {
+  outline: 3px solid var(--color-brand);
+  outline-offset: -3px;
+}
+
 .video-poster {
   width: 100%;
   height: 100%;
