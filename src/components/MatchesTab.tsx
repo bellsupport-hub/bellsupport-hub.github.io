@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   CheckCircle2,
   ChevronRight,
@@ -42,6 +42,21 @@ export function MatchesTab({
     );
   }, [matches]);
 
+  // 次の試合（予定のうちキックオフが一番早いもの）
+  const nextMatchId = useMemo(() => {
+    let next: Match | null = null;
+    for (const m of matches) {
+      if (m.status !== 'scheduled') continue;
+      if (!next || new Date(m.kickoff).getTime() < new Date(next.kickoff).getTime()) {
+        next = m;
+      }
+    }
+    return next ? next.id : null;
+  }, [matches]);
+
+  const nextMatchRef = useRef<HTMLElement | null>(null);
+  const hasScrolledToNext = useRef(false);
+
   const seasonWatchCounts = useMemo(() => {
     let stadium = 0;
     let online = 0;
@@ -75,6 +90,15 @@ export function MatchesTab({
       return true;
     });
   }, [sortedMatches, filter, getWatchStatus]);
+
+  // タブを開いたとき、一覧の上の方にある先の予定を飛ばして次の試合まで移動する
+  useEffect(() => {
+    if (hasScrolledToNext.current || !nextMatchId) return;
+    const el = nextMatchRef.current;
+    if (!el) return;
+    hasScrolledToNext.current = true;
+    el.scrollIntoView({ block: 'start' });
+  }, [nextMatchId]);
 
   return (
     <div className="tab-content">
@@ -157,11 +181,17 @@ export function MatchesTab({
             {filteredMatches.map((match) => {
               const watch = getWatchStatus(match.id);
               const outcome = getMatchOutcome(match);
+              const isNext = match.id === nextMatchId;
 
               return (
-                <article key={match.id} className="surface-card match-card">
+                <article
+                  key={match.id}
+                  ref={isNext ? nextMatchRef : undefined}
+                  className={`surface-card match-card ${isNext ? 'is-next' : ''}`}
+                >
                   <div className="match-card-head">
                     <div className="match-card-meta">
+                      {isNext && <span className="next-chip">NEXT</span>}
                       <span className="round-chip">{match.round}</span>
                       <span className="match-date num-font">
                         {formatKickoffDate(match.kickoff)} {formatKickoffTime(match.kickoff)}
