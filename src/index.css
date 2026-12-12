@@ -370,7 +370,7 @@ a {
 }
 
 .team-label {
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   color: rgba(255, 255, 255, 0.6);
@@ -466,6 +466,10 @@ a {
   gap: 8px;
   overflow-x: auto;
   padding-bottom: 2px;
+  scrollbar-width: none;
+}
+.form-badges-row::-webkit-scrollbar {
+  display: none;
 }
 
 .form-badge-btn {
@@ -508,7 +512,7 @@ a {
 }
 
 .form-opponent {
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 700;
   max-width: 72px;
   white-space: nowrap;
@@ -735,7 +739,7 @@ a {
 }
 
 .win-rate-label {
-  font-size: 0.65rem;
+  font-size: 0.72rem;
   font-weight: 800;
   line-height: 1;
 }
@@ -788,6 +792,10 @@ a {
   gap: 8px;
   overflow-x: auto;
   padding-bottom: 2px;
+  scrollbar-width: none;
+}
+.filter-pills::-webkit-scrollbar {
+  display: none;
 }
 
 .filter-pill {
@@ -819,6 +827,27 @@ a {
   overflow: hidden;
 }
 
+/* 次の試合を目立たせる */
+.match-card.is-next {
+  border: 2px solid var(--color-accent);
+  box-shadow: 0 0 0 4px rgba(123, 193, 67, 0.18), var(--shadow-md);
+  scroll-margin-top: 140px;
+}
+
+.match-card.is-next .match-card-head {
+  background-color: var(--color-accent-soft);
+}
+
+.next-chip {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: var(--color-accent);
+  color: var(--color-dark);
+}
+
 .match-card-head {
   display: flex;
   align-items: center;
@@ -843,7 +872,7 @@ a {
 }
 
 .ha-pill-sm {
-  font-size: 0.66rem;
+  font-size: 0.7rem;
   font-weight: 800;
   padding: 2px 6px;
   border-radius: 4px;
@@ -932,7 +961,7 @@ a {
 }
 
 .outcome-tag {
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 800;
   padding: 2px 7px;
   border-radius: 4px;
@@ -1331,7 +1360,7 @@ a {
 }
 
 .pitch-name {
-  font-size: 0.66rem;
+  font-size: 0.7rem;
   font-weight: 800;
   color: #ffffff;
   background-color: rgba(11, 21, 34, 0.78);
@@ -1526,7 +1555,7 @@ a {
 }
 
 .player-pos-tag {
-  font-size: 0.65rem;
+  font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   opacity: 0.88;
@@ -1580,7 +1609,7 @@ a {
 }
 
 .p-stat-label {
-  font-size: 0.65rem;
+  font-size: 0.72rem;
   font-weight: 700;
   color: var(--color-text-muted);
 }
@@ -2110,9 +2139,11 @@ a {
   border: 1px solid var(--color-border);
   background: var(--color-surface);
   color: var(--color-text);
-  font-size: 0.75rem;
+  /* 16px未満だとiPhoneでタップ時に画面が拡大されるため */
+  font-size: 1rem;
   font-weight: 700;
-  padding: 5px 10px;
+  padding: 4px 12px;
+  flex-shrink: 0;
 }
 
 .video-tag-strip {
@@ -2293,7 +2324,7 @@ a {
 }
 
 .video-source-badge {
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 800;
   padding: 2px 8px;
   border-radius: 999px;
@@ -2310,7 +2341,7 @@ a {
 }
 
 .video-season-badge {
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 700;
   padding: 2px 7px;
   border-radius: 6px;
@@ -2476,7 +2507,7 @@ a {
 }
 
 .nav-label {
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: 700;
 }
 
@@ -2587,7 +2618,7 @@ a {
 }
 
 .venue-ha-badge {
-  font-size: 10px;
+  font-size: 0.7rem;
   font-weight: 900;
   padding: 1px 5px;
   border-radius: 5px;
@@ -2786,7 +2817,7 @@ a {
 }
 
 .stadium-home-stat-box span {
-  font-size: 10px;
+  font-size: 0.7rem;
   opacity: 0.8;
 }
 
@@ -2868,7 +2899,7 @@ a {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  font-size: 11px;
+  font-size: 0.72rem;
   opacity: 0.8;
 }
 
@@ -2985,7 +3016,7 @@ a {
 }
 
 .lineup-pos-tag {
-  font-size: 10px;
+  font-size: 0.7rem;
   font-weight: 800;
   padding: 2px 5px;
   border-radius: 5px;
@@ -3048,7 +3079,7 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 3px;
-  font-size: 10px;
+  font-size: 0.7rem;
   font-weight: 700;
   color: #9ee067;
   text-decoration: none;
@@ -3090,7 +3121,7 @@ a {
 
 .player-romaji {
   margin: 1px 0 0;
-  font-size: 11px;
+  font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   color: var(--color-text-muted, #64748b);
@@ -3108,7 +3139,7 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 3px;
-  font-size: 11px;
+  font-size: 0.72rem;
   font-weight: 700;
   padding: 3px 8px;
   border-radius: 999px;
@@ -3130,7 +3161,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 11px;
+  font-size: 0.72rem;
   font-weight: 800;
   margin-bottom: 6px;
 }
@@ -3178,7 +3209,7 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 3px;
-  font-size: 11px;
+  font-size: 0.72rem;
   font-weight: 700;
   color: #005bac;
   text-decoration: none;
@@ -3205,13 +3236,13 @@ a {
   }
 
   .unofficial-label {
-    font-size: 0.65rem;
+    font-size: 0.7rem;
   }
 
   .refresh-btn,
   .contact-header-btn {
     padding: 5px 8px;
-    font-size: 11px;
+    font-size: 0.7rem;
   }
 
   .matchup-box {
@@ -3243,7 +3274,7 @@ a {
   }
 
   .attendance-stats-5 .att-stat-label {
-    font-size: 0.62rem;
+    font-size: 0.66rem;
     white-space: nowrap;
   }
 
@@ -3288,12 +3319,12 @@ a {
 
   .lineup-player-chip {
     padding: 7px 7px;
-    font-size: 11px;
+    font-size: 0.7rem;
     gap: 4px;
   }
 
   .bottom-nav-btn {
-    font-size: 0.66rem;
+    font-size: 0.7rem;
     white-space: nowrap;
   }
 }
