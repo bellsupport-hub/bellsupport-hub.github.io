@@ -1,6 +1,201 @@
 {
-  "updated_at": "2026-11-27T12:14:01+09:00",
+  "updated_at": "2026-12-14T19:31:37+09:00",
   "videos": [
+    {
+      "id": "vid-E-zGYzcoTIA",
+      "youtube_id": "E-zGYzcoTIA",
+      "title": "【#池田昌生 選手】12月13日（日）明治安田J2リーグ FC今治戦「相模石油グループ マン・オブ・ザ・マッチ」表彰",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-14",
+      "tags": [
+        "インタビュー"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-Qgneaq48emo",
+      "youtube_id": "Qgneaq48emo",
+      "title": "【#石橋瀬凪 選手】12月13日（日）明治安田J2リーグ FC今治戦「相模石油グループ ALL IN.賞」表彰",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-14",
+      "tags": [
+        "インタビュー"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-vgPkPzjh7a4",
+      "youtube_id": "vgPkPzjh7a4",
+      "title": "【神奈川県×湘南ベルマーレ】インターネットの暴力から自分を守る！",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-14",
+      "tags": [
+        "密着・INSIDE"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-41Recsz78ug",
+      "youtube_id": "41Recsz78ug",
+      "title": "【今季2得点目は米ヘディング弾】#深澤佑太 選手ゴール 12月13日（日）FC今治戦　#湘南ベルマーレ #bellmare #サッカー #jリーグ",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-13",
+      "tags": [
+        "密着・INSIDE"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-yu7WgsSzKxc",
+      "youtube_id": "yu7WgsSzKxc",
+      "title": "【PKで先制点獲得🔥】#山田寛人 選手ゴール 12月13日（日）FC今治戦　#bellmare #湘南ベルマーレ #サッカー #jリーグ",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-13",
+      "tags": [
+        "密着・INSIDE"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-PS9pPw381d4",
+      "youtube_id": "PS9pPw381d4",
+      "title": "【公式】ハイライト：湘南ベルマーレvsＦＣ今治 明治安田Ｊ２リーグ 第22節 2026/12/13",
+      "source": "jleague",
+      "channel_name": "Jリーグ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-13",
+      "tags": [
+        "ハイライト"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-ZXm9O8z3osI",
+      "youtube_id": "ZXm9O8z3osI",
+      "title": "【#奥埜博亮 #山田寛人 インタビュー】MATCH REPORT｜ベガルタ仙台 vs 湘南ベルマーレ｜AWAY GAME｜2026/27明治安田J2リーグ第21節｜2026.12.6",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-08",
+      "tags": [
+        "インタビュー"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-q4-JjReo0IA",
+      "youtube_id": "q4-JjReo0IA",
+      "title": "【湘南ベルマーレでの初ゴール！】#武田将平 選手ゴール 12月6日（日）ベガルタ仙台戦　#bellmare #湘南ベルマーレ #jリーグ #サッカー",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-06",
+      "tags": [
+        "密着・INSIDE"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-kcfHZe8Meuo",
+      "youtube_id": "kcfHZe8Meuo",
+      "title": "【Trailer】仲間と、共に、勝つ。 / ベガルタ仙台 vs 湘南ベルマーレ - 2026/27明治安田J2リーグ第21節",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-05",
+      "tags": [
+        "密着・INSIDE"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-QUowuFc0LCU",
+      "youtube_id": "QUowuFc0LCU",
+      "title": "BELLMARE FAN FESTA 2026/27 ～全緑湘南合戦～　チーム分けドラフト会議",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-02",
+      "tags": [
+        "密着・INSIDE"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-86vINfTEUpE",
+      "youtube_id": "86vINfTEUpE",
+      "title": "【#堂鼻起暉 #池田昌生 #石橋瀬凪 インタビュー】MATCH REPORT｜湘南ベルマーレ vs カターレ富山｜HOME GAME｜明治安田J2リーグ第20節｜2026.11.29",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-01",
+      "tags": [
+        "インタビュー"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-vIuzyQgdwns",
+      "youtube_id": "vIuzyQgdwns",
+      "title": "【Trailer】シーズン後半戦。歓喜を、共に。 / 湘南ベルマーレ vs カターレ富山 - 2026/27明治安田J2リーグ第20節",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-11-29",
+      "tags": [
+        "密着・INSIDE"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
+    {
+      "id": "vid-QhKMm5VScCc",
+      "youtube_id": "QhKMm5VScCc",
+      "title": "【#上月壮一郎 #保田成琉 #武田将平 インタビュー】MATCH REPORT｜湘南ベルマーレ vs ヴァンフォーレ甲府｜HOME GAME｜明治安田J2リーグ第19節｜2026.11.25",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-11-27",
+      "tags": [
+        "インタビュー"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
     {
       "id": "vid-rq-oXbqDdI0",
       "youtube_id": "rq-oXbqDdI0",
