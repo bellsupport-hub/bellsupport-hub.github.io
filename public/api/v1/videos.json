@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-17T12:03:29+09:00",
+  "updated_at": "2026-12-21T10:52:12+09:00",
   "videos": [
+    {
+      "id": "vid-LnywVp45nHk",
+      "youtube_id": "LnywVp45nHk",
+      "title": "2026 J.LEAGUE INTERNATIONAL YOUTH CUP【決勝戦】ＣＲフラメンゴ  vs ＳＬベンフィカ",
+      "source": "jleague",
+      "channel_name": "Jリーグ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-19",
+      "tags": [
+        "新体制・イベント"
+      ],
+      "match_id": null,
+      "player_ids": [],
+      "manual_override": false
+    },
     {
       "id": "vid-fFyEH7DASO8",
       "youtube_id": "fFyEH7DASO8",
