@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-17T12:03:29+09:00",
+  "updated_at": "2026-12-28T11:41:56+09:00",
   "videos": [
+    {
+      "id": "vid-9IaG33wAzR0",
+      "youtube_id": "9IaG33wAzR0",
+      "title": "ベルっちが行く！｜酸素カプセル #O2DOCTOR ルームツアー編｜SHONAN BELLMARE",
+      "source": "bellmare",
+      "channel_name": "湘南ベルマーレ公式チャンネル",
+      "season": "2026-27",
+      "published_at": "2026-12-24",
+      "tags": [
+        "新体制・イベント"
+      ],
+      "match_id": null,
+      "player_ids": [
+        "hakamata-yutaro",
+        "ohno-kazunari"
+      ],
+      "manual_override": false
+    },
     {
       "id": "vid-fFyEH7DASO8",
       "youtube_id": "fFyEH7DASO8",
